@@ -13,6 +13,7 @@
   * [VXLAN/EVPN networking](arch_evpn)
   * [Generic Datastore Mode](arch_generic_ds)
 * Additional Options:
+  * [Sunstone Installation](arch_sunstone)
   * [Airgapped installation](sys_airgap)
   * [Front-end installation as VMs](arch_infra)
   * [Connect through a bastion host](arch_bastion)

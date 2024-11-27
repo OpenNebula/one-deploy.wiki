@@ -39,7 +39,7 @@ Continue in the venv! :hugs:
 
 ## Requirements (Server)
 
-To deploy Molecule integration environments (`ceph-hci`, `passenger-ha`, ...) you will need a working
+To deploy Molecule integration environments (`ceph-hci`, `ssl-ha`, ...) you will need a working
 OpenNebula instance with pre-configured networking and pre-installed OS images and VM templates.
 
 > [!NOTE]
@@ -83,8 +83,7 @@ molecule list
 ```shell
 ~/one-deploy $ molecule list
 INFO     Running ceph-hci > list
-INFO     Running federation > list
-INFO     Running federation-ha > list
+INFO     Running ssl-ha > list
 INFO     Running prometheus-ha > list
 INFO     Running ssl-ha > list
                    ╷             ╷                  ╷               ╷         ╷
