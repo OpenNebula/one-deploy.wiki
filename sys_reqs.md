@@ -41,10 +41,11 @@ Then, proceed to install the requirements using your preferred method below:
 ### Method 1: Install in a Python virtual environment using poetry
 
 To install poetry, run the below commands for your operating system:
-
-| Ubuntu 22.04                              | Ubuntu 24.04                 |
-|-------------------------------------------|------------------------------|
-| `apt install python3-pip python3-poetry`  | `apt install python3-poetry` |
+```
+apt install pipx
+pipx install poetry
+pipx ensurepath
+```
 
 Go to the `one-deploy` root directory and install the requirements:
 
