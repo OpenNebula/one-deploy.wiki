@@ -45,6 +45,7 @@ To install poetry, run the below commands for your operating system:
 apt install pipx
 pipx install poetry
 pipx ensurepath
+source ~/.bashrc
 ```
 
 Go to the `one-deploy` root directory and install the requirements:
