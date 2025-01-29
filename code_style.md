@@ -127,9 +127,6 @@ Please take a look at the idiom below, this is the way we recommend for implemen
         another_custom_fact: custom_value
 ```
 
-> [!WARNING]
-> A note about `ansible-lint`. The code above fails to validate with `ansible-lint` due to missing `name:` attribute, that's the main reason we don't use `ansible-lint`. Also, `ansible-lint` is annoying to use in general, so we don't use it. *We're open to discussing it if you really (x2) think you can change our minds.* :thinking:
-
 ### 2.3 Use Jinja2 with task vars
 
 Please take a look at the example task below. You can see that it actually processes multiple JSON payloads, so you can (arguably) consider it to be complex. Now imagine all the code under `vars:` is written as a single line or split into multiple tasks. :anger:
