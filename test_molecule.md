@@ -4,27 +4,38 @@
 
 ## Requirements (Client)
 
-`Molecule` and `pyone` are installed as Python/pip dependencies for `one-deploy`:
+Install [hatch](https://github.com/pypa/hatch) into your OS.
+
+Install one-deploy requirements using the included Makefile:
 
 ```shell
-~/one-deploy$ cat requirements.txt
-netaddr
-molecule
-pyone>=6.8.0
+make requirements
 ```
 
-You can install all one-deploy requirements using the included Makefile:
+Use hatch to (re)create the "default" venv:
 
 ```shell
-~/one-deploy $ make requirements
+hatch env prune
+hatch env create
 ```
 
-Or directly:
+Enter the "default" venv:
 
 ```shell
-~/one-deploy $ pip3 install -r requirements.txt
-~/one-deploy $ ansible-galaxy collection install -r requirements.yml
+hatch shell
 ```
+
+Check ansible version:
+
+```shell
+ansible-playbook --version | head -n1
+ansible-playbook [core 2.16.14]
+```
+
+> [!WARNING]
+> For the `ceph-hci` scenario you should use the "ceph" hatch venv.
+
+Continue in the venv! :hugs:
 
 ## Requirements (Server)
 
@@ -36,8 +47,8 @@ OpenNebula instance with pre-configured networking and pre-installed OS images a
 
 Download (and rename) VM templates and OS images into your OpenNebula instance:
 
+- `Ubuntu 24.04` -> `ubuntu2404`
 - `Ubuntu 22.04` -> `ubuntu2204`
-- `Ubuntu 20.04` -> `ubuntu2004`
 - `AlmaLinux 9` -> `alma9`
 - `AlmaLinux 8` -> `alma8`
 
@@ -58,7 +69,7 @@ ONE_RANGE3: 172.20.86.108 4
 ```
 
 - Provide OpenNebula endpoint and credentials.
-- Provide your support token (required for the `prometheus-ha` environment).
+- Provide your support token (optional).
 - Customize VNET name, subnet and IP ranges.
 
 ## Converging Environments
@@ -72,22 +83,31 @@ molecule list
 ```shell
 ~/one-deploy $ molecule list
 INFO     Running ceph-hci > list
-INFO     Running passenger-ha > list
+INFO     Running federation > list
+INFO     Running federation-ha > list
 INFO     Running prometheus-ha > list
+INFO     Running ssl-ha > list
                    ╷             ╷                  ╷               ╷         ╷
   Instance Name    │ Driver Name │ Provisioner Name │ Scenario Name │ Created │ Converged
 ╶──────────────────┼─────────────┼──────────────────┼───────────────┼─────────┼───────────╴
   ceph-hci-f1      │ default     │ ansible          │ ceph-hci      │ false   │ false
   ceph-hci-n1      │ default     │ ansible          │ ceph-hci      │ false   │ false
   ceph-hci-n2      │ default     │ ansible          │ ceph-hci      │ false   │ false
-  passenger-ha-f1  │ default     │ ansible          │ passenger-ha  │ false   │ false
-  passenger-ha-f2  │ default     │ ansible          │ passenger-ha  │ false   │ false
-  passenger-ha-f3  │ default     │ ansible          │ passenger-ha  │ false   │ false
-  passenger-ha-f4  │ default     │ ansible          │ passenger-ha  │ false   │ false
+  federation-f1    │ default     │ ansible          │ federation    │ false   │ false
+  federation-f2    │ default     │ ansible          │ federation    │ false   │ false
+  federation-f3    │ default     │ ansible          │ federation    │ false   │ false
+  federation-ha-f1 │ default     │ ansible          │ federation-ha │ false   │ false
+  federation-ha-f2 │ default     │ ansible          │ federation-ha │ false   │ false
+  federation-ha-f3 │ default     │ ansible          │ federation-ha │ false   │ false
+  federation-ha-f4 │ default     │ ansible          │ federation-ha │ false   │ false
   prometheus-ha-f1 │ default     │ ansible          │ prometheus-ha │ false   │ false
   prometheus-ha-f2 │ default     │ ansible          │ prometheus-ha │ false   │ false
   prometheus-ha-f3 │ default     │ ansible          │ prometheus-ha │ false   │ false
   prometheus-ha-f4 │ default     │ ansible          │ prometheus-ha │ false   │ false
+  ssl-ha-f1        │ default     │ ansible          │ ssl-ha        │ false   │ false
+  ssl-ha-f2        │ default     │ ansible          │ ssl-ha        │ false   │ false
+  ssl-ha-f3        │ default     │ ansible          │ ssl-ha        │ false   │ false
+  ssl-ha-f4        │ default     │ ansible          │ ssl-ha        │ false   │ false
 ```
 
 To deploy the `ceph-hci` environment:
