@@ -16,9 +16,10 @@ The playbooks have been tested and verified on the following systems:
 * The user that will perform the installation needs to sudo to root
 
 ## Installing the Requirements
+
 There are essentially two installation methods:
 
-* Method 1: Install in a Python virtual environment, using [poetry](https://python-poetry.org/)
+* Method 1: Install in a Python virtual environment, using [hatch](https://hatch.pypa.io/latest/)
 * Method 2: Pre-install Ansible system-wide
 
 Below is a brief description of each method. For details on installation and running the playbooks, see [Using the Playbooks](sys_use).
@@ -38,12 +39,11 @@ This will clone to directory `one-deploy`.
 
 Then, proceed to install the requirements using your preferred method below:
 
-### Method 1: Install in a Python virtual environment using poetry
+### Method 1: Install in a Python virtual environment using hatch
 
-To install poetry, run the below commands for your operating system:
+To install hatch, run the below commands for your operating system:
 ```
-apt install pipx
-pipx install poetry
+pipx install hatch
 pipx ensurepath
 source ~/.bashrc
 ```
@@ -56,22 +56,24 @@ cd ./one-deploy/ && make requirements
 
 This installs the virtual environment with all requirements. To list the new virtual environment, run:
 ```
-poetry env list
+hatch env show
 ```
 
-Spawn a shell in the virtual environment:
+Spawn a shell in the virtual environment (default):
 ```
-poetry shell
+hatch shell
 ```
 
-After switching to the virtual environment, your terminal prompt should begin with the string `(one-deploy-py<version>)`, e.g. `(one-deploy-py3.12)` as shown below:
+After switching to the virtual environment (default), your terminal prompt should begin with the string `(one-deploy)`, as shown below:
 
 ```
-~/one-deploy$ poetry shell
-Spawning shell within /home/user/.cache/pypoetry/virtualenvs/one-deploy-Yw-1D8Id-py3.12
-~/one-deploy$ . /home/basedeployer/.cache/pypoetry/virtualenvs/one-deploy-Yw-1D8Id-py3.12/bin/activate
-(one-deploy-py3.12) front-end:~/one-deploy$
+~/one-deploy$ hatch shell
+~/one-deploy$ source "/home/user/.local/share/hatch/env/virtual/one-deploy/zyWWq5iB/one-deploy/bin/activate"
+(one-deploy) ~/one-deploy$
 ```
+
+> [!NOTE]
+> When using make, ansible-playbook is executed in dedicated hatch vitual envs automatically (entering `hatch shell` is not required).
 
 ### Method 2: Pre-install Ansible system-wide
 
@@ -89,5 +91,5 @@ make requirements
 ```
 
 > [!TIP]
-> If you want to ensure poetry is not used even if it’s available on the system, for building the requirements run `make requirements POETRY_BIN=`.
+> If you want to ensure hatch is not used even if it’s available on the system, for building the requirements run `make requirements HATCH_BIN=`.
 

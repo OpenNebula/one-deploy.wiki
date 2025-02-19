@@ -25,7 +25,7 @@ This will clone the playbooks in the `one-deploy` directory.
 If you have Ansible already installed, you can also use `ansible-galaxy` to install directly from the GitHub repo:
 
 ```shell
-$ ansible-galaxy collection install --upgrade git@github.com:OpenNebula/one-deploy.git,release-1.2.0
+$ ansible-galaxy collection install --upgrade git@github.com:OpenNebula/one-deploy.git,release-1.2.1
 ```
 
 > [!NOTE]
@@ -220,12 +220,19 @@ For a complete list of playbooks and roles please refer to the [Playbook Referen
 | `datastore`  | Manage datastores                                       |
 | `flow`       | Manage the OneFlow service                              |
 | `frontend`   | Run all tasks needed for Front-end deployment           |
+| `fstab`      | Manage `/etc/fstab`                                     |
 | `gate`       | Manage OneGate Server and Proxy services                |
 | `grafana`    | Manage Grafana                                          |
-| `gui`        | Manage Sunstone and FireEdge services                   |
+| `gui`        | Manage the FireEdge service                             |
+| `hosts`      | Manage `/etc/hosts`                                     |
+| `infra`      | Manage the "VM Front-ends"                              |
 | `keys`       | Generate and provision SSH keys (password-less login)   |
 | `libvirt`    | Apply various Libvirt-related fixes on OpenNebula Nodes |
 | `network`    | Manage networking                                       |
 | `node`       | Run all tasks needed for Node deployment                |
 | `preinstall` | Download and install (only) all software packages       |
 | `prometheus` | Manage Prometheus Server and exporters                  |
+| `provision`  | Manage the OneProvision service                         |
+| `stage1`     | Solo, FED, HA or FED + HA Front-end deployments         |
+| `stage2`     | KVM node provisioning                                   |
+| `stage3`     | Manage OpenNebula objects (datastores and networks)     |
