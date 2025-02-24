@@ -28,6 +28,12 @@ If you have Ansible already installed, you can also use `ansible-galaxy` to inst
 $ ansible-galaxy collection install --upgrade git@github.com:OpenNebula/one-deploy.git,release-1.2.1
 ```
 
+or
+
+```shell
+$ ansible-galaxy collection install --upgrade git+https://github.com/OpenNebula/one-deploy.git,release-1.2.1
+```
+
 > [!NOTE]
 > Although pre-release `0.1.0` was initially pushed to the [Ansible Galaxy community site](https://galaxy.ansible.com/opennebula), this is no longer being maintained. Cloning or installing from the GitHub repo is a much cleaner method, as described in the [Ansible documentation](https://docs.ansible.com/ansible/latest/collections_guide/collections_installing.html#installing-a-collection-from-a-git-repository).
 
