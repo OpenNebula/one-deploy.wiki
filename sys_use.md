@@ -113,7 +113,6 @@ all:
         managed: true
         template:
           VN_MAD: bridge
-          PHYDEV: eth0
           BRIDGE: br0
           AR:
             TYPE: IP4
