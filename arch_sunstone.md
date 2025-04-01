@@ -1,6 +1,6 @@
 [//]: # ( vim: set wrap : )
 
-# Suntone Installation
+# Sunstone Installation
 
 Since [OpenNebula 6.10](https://docs.opennebula.io/6.10/intro_release_notes/release_notes/whats_new.html#whats-new-in-version), the new Sunstone server is now served by [FireEdge](https://docs.opennebula.io/stable/installation_and_configuration/opennebula_services/fireedge.html#fireedge-conf).
 
