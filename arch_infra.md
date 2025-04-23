@@ -8,7 +8,7 @@ In `one-deploy`, the functionality for bootstrapping Front-end VMs is provided b
 
 ## Pre-requisites
 
-You will need bare-metal hosts with Libvirt software pre-installed. These are the hosts where the OpenNebula Front-ends will be installed as VMs. You must install Libvirt prior to running the deployment. For example, in Ubuntu run `apt install -y libvirt-clients libvirt-daemon-system qemu-kvm` or `apt install opennebula-node-kvm`.
+You will need bare-metal hosts with Libvirt software pre-installed. These are the hosts where the OpenNebula Front-ends will be installed as VMs. You must install Libvirt prior to running the deployment. For example, in Ubuntu run `apt install -y libvirt-clients libvirt-daemon-system qemu-kvm` or `apt install opennebula-node-kvm`. In Alma Linux, a `sudo dnf install -y libvirt-daemon-kvm libvirt-client` (ensure that the service `libvirtd` is working) should be OK.
 
 ## Populating the Inventory
 
