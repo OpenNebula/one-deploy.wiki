@@ -118,7 +118,7 @@ The table below lists some of the parameters, which you should update to your ow
 | `ansible_user` | The user that will run the Ansible playbook.                                                   |
 | `one_pass`     | Password for the OpenNebula user `oneadmin`.                                                   |
 | `vn`           | Definition of the OpenNebula virtual network ("`admin_net`") that will be created for the VMs. |
-| `PHYDEV`       | The physical interface on the servers that will attach to the virtual to the virtual network.  |
+| `PHYDEV`       | The physical interface on the servers that will attach to the virtual network.  |
 | `AR`           | Address range (first IP and size) to assign to the VMs.                                        |
 | `GATEWAY`      | Default gateway for the network.                                                               |
 | `DNS`          | DNS server for the network.                                                                    |
