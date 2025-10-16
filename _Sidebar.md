@@ -12,6 +12,7 @@
   * [Federated Front-ends](arch_fed)
   * [VXLAN/EVPN networking](arch_evpn)
   * [Generic Datastore Mode](arch_generic_ds)
+  * [PCI Passthrough](pci_passthrough)
 * Additional Options:
   * [Sunstone Installation](arch_sunstone)
   * [Airgapped installation](sys_airgap)
