@@ -13,8 +13,8 @@ For a step-by-step tutorial on deploying on this architecture, please see the [S
 > [!NOTE]
 > The playbook assumes that the NFS server is already configured and available for the nodes where you will deploy your cloud.
 
-<p align="center">
-<img src="images/arch_shared.png" width="60%">
+<p align="center" width="100%">
+<img width="50%" alt="one_deploy_arch_shared" src="https://github.com/user-attachments/assets/8db3c0b4-4da5-46c4-9f0a-210813f6dbcb" />
 </p>
 
 ## Storage
