@@ -8,7 +8,7 @@ In this architecture the Front-end and hypervisors are deployed in the same flat
 
 This page briefly describes each component of the architecture and lists the corresponding configuration for automatic deployment.
 
-For a step-by-step tutorial on deploying on this architecture, please see the [OpenNebula documentation](https://docs.opennebula.io/stable/installation_and_configuration/automatic_deployment/one_deploy_tutorial_shared_ds.html).
+For a step-by-step tutorial on deploying on this architecture, please see the [Shared Storage Deployment Tutorial](https://github.com/OpenNebula/one-deploy/wiki/tutorial_shared_ds).
 
 > [!NOTE]
 > The playbook assumes that the NFS server is already configured and available for the nodes where you will deploy your cloud.
