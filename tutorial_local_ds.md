@@ -7,7 +7,7 @@ In this tutorial, we’ll use OneDeploy to automatically deploy a simple OpenNeb
 This sample architecture uses a basic network configuration, a flat (bridged) network, where each VM’s IP is part of the same network as the Hypervisors.
 
 <p align="center" width="100%">
-<img width="40%" alt="one_deploy_arch_local" src="https://github.com/user-attachments/assets/920816e2-3fc0-4197-a8a6-1420129f6e18" />
+<img width="50%" alt="one_deploy_arch_local" src="https://github.com/user-attachments/assets/920816e2-3fc0-4197-a8a6-1420129f6e18" />
 </p>
 
 Throughout the tutorial we’ll use three server machines, please be sure to replace these references to your own IP addresses:
