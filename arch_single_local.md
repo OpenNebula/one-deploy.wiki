@@ -8,9 +8,11 @@ The Front-end and hypervisors are in the same flat (bridged) network.
 
 This page briefly describes each component of the architecture and lists the corresponding configuration for automatic deployment.
 
-For a step-by-step tutorial on deploying on this architecture, please see the [OpenNebula documentation](https://docs.opennebula.io/stable/installation_and_configuration/automatic_deployment/one_deploy_tutorial_local_ds.html).
+For a step-by-step tutorial on deploying on this architecture, please see the [Local Storage Deployment Tutorial](https://github.com/OpenNebula/one-deploy/wiki/tutorial_local_ds).
 
-[[images/arch_local.png|Single Front-end with local storage]]
+<p align="center" width="100%">
+<img width="50%" alt="one_deploy_arch_local" src="https://github.com/user-attachments/assets/920816e2-3fc0-4197-a8a6-1420129f6e18" />
+</p>
 
 ## Storage
 
