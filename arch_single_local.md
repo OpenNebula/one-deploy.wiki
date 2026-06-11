@@ -1,6 +1,6 @@
 [//]: # ( vim: set wrap : )
 
-# Deploying a Single Front-end & Local Storage
+# Deploying a Single Front-end with Local Storage
 
 In this architecture, a single Front-end runs all of the OpenNebula services, and the Virtual Machines (VMs) run on Hypervisor hosts. VM images are hosted in the Front-end, and transferred to the Hypervisor nodes as needed.
 
