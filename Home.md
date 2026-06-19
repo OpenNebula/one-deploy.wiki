@@ -8,9 +8,6 @@ The supported automated deployments include advanced features such as Ceph stora
 
 The documentation is organized in sections according to architecture and installation type. It includes examples of deployments on three reference architectures, progressing from the most simple (based on local storage) to the most complex (Ceph storage). Each section includes concise explanations of the configurations implemented on both the platform and OpenNebula. Reference and examples are also provided for additional configurations such as HA, federation, VXLAN and others.
 
-> [!TIP]
-> For installing on the local storage and shared storage reference architectures, the OpenNebula documentation includes two step-by-step [tutorials](https://docs.opennebula.io/7.0/software/installation_process/automatic_installation_with_onedeploy/one_deploy_overview).
-
 ## Contents
 
 * General Documentation (Common to all Installations):
