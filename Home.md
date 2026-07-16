@@ -5,7 +5,7 @@
 OneDeploy, the OpenNebula Ansible project, is a set of playbooks and roles that enable you to deploy an OpenNebula cloud in a simple and convenient way.
 
 > [!WARNING]
-> We don't recommend to use one-deploy tool for your cloud management (e.g. configuring new HV nodes and adding them into your production cloud) for the clouds initially NOT deployed  with one-deploy and in clouds which configuration drifted from the original onedeploy-based deployment.
+> We don't recommend to use `one-deploy` tool for your cloud management (e.g. configuring new HV nodes and adding them into your production cloud) for the clouds initially **NOT** deployed  with `one-deploy` and in clouds which configuration drifted from the original onedeploy-based deployment.
 
 The supported automated deployments include advanced features such as Ceph storage, High Availability for the Front-end, federation, and installing the Front-end in a VM.
 
