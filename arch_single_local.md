@@ -38,13 +38,14 @@ To use a dedicated volume mounted at a custom location (e.g. `/mnt/one_datastore
 ```
 ds:
   mode: ssh
-  mounts:
-  - type: system
-    path: /mnt/one_datastores/system/
-  - type: image
-    path: /mnt/one_datastores/default/
-  - type: files
-    path: /mnt/one_datastores/files/
+  config:
+    mounts:
+      - type: system
+        path: /mnt/one_datastores/system/
+      - type: image
+        path: /mnt/one_datastores/default/
+      - type: files
+        path: /mnt/one_datastores/files/
 ```
 
 The resulting directory structure on each host is shown below:
